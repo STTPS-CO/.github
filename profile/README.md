@@ -56,6 +56,7 @@ flowchart LR
 - **Customers:** contact the brand directly through its website.
 - **Partners, investors and press:** [hello@sttps.co](mailto:hello@sttps.co).
 - **Franchising:** apply through [stopwash.lk](https://stopwash.lk).
+- **Security researchers:** see our [security policy](https://github.com/STTPS-CO/.github/blob/main/SECURITY.md).
 - **Engineers and contributors:** our repositories are private. If you have been given access, sign in to GitHub as a member of this organisation to see the engineering guide on this page.
 
 <div align="center">
